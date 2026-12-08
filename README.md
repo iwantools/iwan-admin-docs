@@ -8,7 +8,7 @@
 | 内容 | 来源（基座仓） |
 |---|---|
 | 色彩 / 圆角 / 字号 Token | `web/src/styles/globals.css` |
-| Patterns 组件清单 | `web/src/shared/components/*.tsx` |
+| Patterns 组件清单 | `web/src/components/patterns/*.tsx` |
 | 基础组件清单 | `web/src/components/ui/*.tsx` |
 | 组件源码链接 | github.com/iwantools/iwan-admin（main 分支） |
 

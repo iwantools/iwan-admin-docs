@@ -5,7 +5,7 @@
  * 数据源（相对工作区根）：
  *   projects/iwan-admin/web/src/styles/globals.css      → 设计 token（色彩/圆角/字号）
  *   projects/iwan-admin/web/src/shared/menu-icons.ts    → 菜单图标注册表
- *   projects/iwan-admin/web/src/components/patterns/*.tsx → patterns 组件清单（ADR-0010/0011：shared/components 已收口为 patterns）
+ *   projects/iwan-admin/web/src/components/patterns/*.tsx → patterns 组件清单（ADR-0010/0011：patterns 为组合层目录）
  *   projects/iwan-admin/web/src/components/ui/*.tsx     → 基础组件清单
  *
  * 用法：
@@ -48,8 +48,8 @@ function parseTokens() {
 }
 
 // ---------- 组件清单 ----------
-/** 源码链接分支：v1.0.0 合入 main 后改回 'main' */
-const SOURCE_BRANCH = 'refactor/v1.0.0';
+/** 源码链接分支：跟随基座正式主线 */
+const SOURCE_BRANCH = 'main';
 
 function listComponents(relDir) {
   const absDir = resolve(baseWeb, relDir);
